@@ -17,7 +17,7 @@ body {
     font-family: 'Poppins', sans-serif;
     line-height: 1.6;
     color: #fff;
-    background-color: #2e294e;
+    background: linear-gradient(to bottom, #ffcccc, #8b0000);
     background-attachment: fixed;
     overflow-x: hidden;
     min-height: 100vh;
@@ -58,7 +58,7 @@ header h1 {
     display: flex;
     align-items: center;
     color: #fff;
-    font-family: 'Azeret Mono', sans-serif;
+    font-family: 'Poppins', sans-serif;
     letter-spacing: 1px;
     text-transform: uppercase;
 }
@@ -115,8 +115,6 @@ nav ul li a:hover {
 
 main {
     min-height: calc(100vh - 80px); /* Subtract header height */
-    background-color: #2e294e;
-    background-attachment: fixed;
     flex: 1;
 }
 
@@ -134,8 +132,8 @@ main {
 }
 
 .tagline {
-    font-family: 'Dancing Script', cursive;
-    color: #FFB563;
+    font-family: 'Poppins', sans-serif;
+    color: #550000;
     font-size: 48px;
     margin-bottom: 20px;
     font-weight: 700;
@@ -172,8 +170,8 @@ main {
 }
 
 .primary-btn {
-    background-color: #81a4cd;
-    color: #1b5e20;
+    background-color: #550000;
+    color: #fff;
     display: flex;
     align-items: center;
     gap: 10px;
